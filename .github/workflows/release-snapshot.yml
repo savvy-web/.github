@@ -41,7 +41,7 @@ jobs:
     # No contents: write. A snapshot never commits, pushes, tags or releases.
     permissions:
       contents: read
-      id-token: write
+      id-token: write # signs the job in to the hosted turbo cache
       packages: write
     steps:
       - name: Checkout

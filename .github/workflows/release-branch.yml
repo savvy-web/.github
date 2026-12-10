@@ -39,7 +39,7 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
-      id-token: write
+      id-token: write # signs the job in to the hosted turbo cache
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -51,8 +51,9 @@ jobs:
         id: runtime
         uses: savvy-web/silk-runtime-action@v2
         with:
+          install-deps: true
+          ignore-scripts: true
           turbo-api: https://cache.savvyweb.systems
-          install-deps: false
 
       - name: Run release
         uses: savvy-web/silk-release-action@v5

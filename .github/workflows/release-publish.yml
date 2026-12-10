@@ -47,7 +47,7 @@ jobs:
       TURBO_RUN_SUMMARY: "1"
     permissions:
       contents: write
-      id-token: write
+      id-token: write # signs the job in to the hosted turbo cache
       packages: write
       attestations: write
       artifact-metadata: write
