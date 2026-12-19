@@ -189,7 +189,10 @@ jobs:
           }
 
           case "$GITHUB_REPOSITORY" in
-            savvy-web/systems)
+            # The silk plugin moved from savvy-web/systems (now only the
+            # marketplace) to savvy-web/silk, whose fixed group versions the
+            # plugin's tracking workspace with every release.
+            savvy-web/silk)
               add_if_released "@savvy-web/ai-plugins" "silk" "claude-code"
               add_if_released "@savvy-web/ai-plugins" "silk" "copilot"
               ;;
